@@ -1,0 +1,274 @@
+*{
+    font-family: Arial,sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    }
+    :root{
+    --verde-escuro:#14424b;
+    --verde:#2f9364;
+    --orange:#ff7c37;
+    --degrade-btn:linear-gradient(#fe9611,#ff5c00);
+    --color-p:#a1a1a1e1;
+    --color-p-2:#868585;
+    }
+    .background-verde{
+    background: var(--verde-escuro); 
+    }
+    .container{
+     max-width: 1440px;  
+     padding: 0 5%; 
+     margin: 0 auto;
+    }
+    section,
+    footer{
+      padding: 2.7rem 0;
+
+    }
+    .btn-gradiente{
+        padding: 10px 25px;
+        color: white;
+        border: none;
+        cursor: pointer;
+        background-image:var(--degrade-btn);
+    }
+    nav{
+      display:flex ;  
+      justify-content: space-between;
+      align-items:center;
+      padding:20px 0;
+    }
+.logo a{
+font-size:30px;
+font-weight:bold;
+color:white;     
+}
+.ul{
+display: flex;
+    align-items: center;   
+    }
+ ul  li{
+margin: 0 35px;
+font-size:15px ;
+}
+ .ul li a{
+    color:white !important;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.4s case-in-out;
+}
+main .container{
+display: flex;
+align-items:center;
+justify-content: space-between;
+margin-top: 30px;
+}
+.main-text{
+width: 50%; 
+color:white; 
+}
+.main-text h1{
+font-size: 4.5rem;
+}
+.main-text div{
+display: flex;
+align-items: center;
+margin-top: 20px;
+}
+.menu-icon {
+ display:none;
+ text-align: center;
+ margin-top: 15px;
+position: relative;
+z-index: 10;
+    }
+.resultados{
+background: #FA8607;
+    }
+.resultados .container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}   
+.resultados .resultados-text{
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 600;
+  width: 50%;
+}
+.resultados .resultados-numeros{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+.resultados  .resultados-numeros p{
+  text-align: center;
+  margin: 0 30px;
+  font-size: 20px;
+}
+.resultados  .resultados-numeros p span{
+  font-size: 30px;
+  font-weight: 300;
+}
+.diferencias .container{
+  display: flex;
+  justify-content: space-between;
+  margin: 30px auto;
+}
+.diferencias .card{
+  width: 30%;
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+.diferencias  .card:hover{
+background-color: orange;
+box-shadow: 0px 10px 67px 8px #FA8607;
+}
+.diferencias .card img{
+width: 60px; ;
+}
+.diferencias .card.titulo{
+margin: 13px 0;
+font-weight: 600;
+}
+.escola .container{
+  display: flex;
+align-items: center;
+}
+.escola .escola-img{
+  width: 40%;
+}
+.escola .escola-text{
+  width: 40%;
+  padding-left: 90px;
+}
+.escola .escola-img img{
+width: 100%;
+border-radius: 10px;
+margin: 20px 0;
+}
+
+.escola .escola-text h2{
+  font-size: 2.1em;
+}
+.escola .escola-text p{
+  margin: 20px 0;
+  color: var(--verde-escuro);
+  .escola .escola-text  b{
+    font-size: 25px;
+    color: black;
+  }
+  
+}
+footer{
+ background-color:#14424b; 
+}
+footer  .container{
+  display: flex;
+  color: white;
+ }
+ footer  .container ul{
+  width: 25%;
+ }
+footer  .container h3{
+ margin-bottom: 16px;
+ font-weight: 600;
+}
+footer .container img{
+margin-right: 10px;
+ }
+footer .container  ul > p{
+margin-bottom: 20px;
+   }
+   footer .container  li{
+    margin: 10px 0;
+       }
+  footer .container  a{
+  color: white;
+ }          
+@media(max-width:930px){
+.menu-icon{
+display:block;
+}
+.ul {
+position:fixed;
+background-color:var(--verde-escuro);
+top:0;
+width:100%;
+height:100%;
+left:100%;
+transition: 0.3s;
+flex-direction: column;
+justify-content: center;
+ }
+ .ul li{
+    font-size: 21px;
+    margin: 20px 0;
+ }
+   .ul.ativo{
+left: 0%;
+}
+main .container{
+flex-direction: column;
+}
+main .container.main-img{
+  width: 100%;  
+  margin: 20px 0;
+}
+main .container .main-text{
+    width: 100%;  
+    margin: 20px 0;
+    text-align: center;
+  }
+  main .container  .main-text h1{
+    font-size: 4rem;
+  }
+  main .container  .main-text div{
+    justify-content: center;
+  }
+  .resultados .container{
+    flex-direction:column;
+  }
+  .resultados  .resultados-text,
+  .resultados  .resultados-numeros{
+    width: 100%;
+    text-align: center;
+  }
+  .resultados-numeros{
+    margin-top: 6%;
+  }
+  .diferencias  .container{
+    flex-direction: column;
+  }
+  .diferencias   .card{
+    width: 100%;
+  }
+  .escola .container{
+    flex-direction: column-reverse;
+  }
+  .escola .escola-text,
+  .escola .escola-img{
+    width: 100%;
+    text-align: center;
+  }
+  footer .container{
+    flex-direction: column;
+       }  
+       footer .container ul{
+        width: 100%;
+        margin-bottom: 30px;
+           }
+           
+}
+@media(max-width:440px){
+ .resultados  .resultados-numeros{
+  flex-direction: column;
+ }
+ main .container  .main-text h1{
+  font-size: 3rem;
+ }
+}

@@ -1,0 +1,47 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   min-height:  100vh;
+    background:url('pablo.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.container{
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: white;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+}
+    button {
+        width: 100%;
+        height: 50px;
+        background-color: rgba(0, 0, 0, .2);
+        border: 2px solid rgba(0, 0, 0, .2);
+        border-radius: 40px;
+        cursor: pointer;
+        font-size: 16px;
+        color:white ;
+        font-weight: 600;
+  box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+  background-position: center;
+    }
+h2 {
+    color:#14424b ;
+    font-size: 16px;
+    font-family: Arial, sans-serif; 
+    justify-content:space-between;
+    }
+    li{
+    color:#14424b ;
+    font-size: 16px;
+    font-family: Arial, sans-serif; 
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 6px;
+    margin: -15px 0 15px;
+    text-decoration: none 
+        }
